@@ -1,0 +1,44 @@
+name: Specification gap
+description: A specification could not express something your operation actually does.
+labels:
+  - model-gap
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when a schema or specification in this organization has no way to represent a real situation in your operation,
+        so you had to leave it out, force it into a field it does not belong in, or work around it outside the spec entirely.
+        This is not a bug report. It is a gap in what the model can say.
+
+  - type: input
+    id: operation-type
+    attributes:
+      label: Type of operation
+      description: The kind of business or workflow this applies to, and which specification you were working against.
+      placeholder: "Industrial refrigeration contractor, after-hours dispatch; service-call-escalation-spec"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-tried-to-represent
+    attributes:
+      label: What you tried to represent
+      description: Describe the real situation, rule, or exception you needed the specification to capture.
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-did-instead
+    attributes:
+      label: What you did instead
+      description: How you worked around the gap. Forced it into an unrelated field, dropped it, handled it outside the spec, and so on.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: Any example data included here is fabricated, not from a real customer or site.
+          required: true

@@ -1,0 +1,17 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE directories
+.vscode/
+.idea/
+*.swp
+
+# Credential and secret patterns.
+# GitHub push protection catches many of these on push, but it is a backstop,
+# not a plan. Do not rely on it: keep secrets out of commits in the first place.
+.env
+.env.*
+*.pem
+*.key

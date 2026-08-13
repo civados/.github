@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in a repository is not working as documented.
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing this, check whether the problem is a security vulnerability. If it is, do not use this form.
+        Use GitHub private vulnerability reporting on the affected repository instead, or see [SECURITY.md](https://github.com/civados/.github/blob/main/SECURITY.md).
+
+  - type: input
+    id: repo-commit
+    attributes:
+      label: Repository and commit
+      description: Which repository, and which commit, tag, or version were you using.
+      placeholder: "civados/service-call-escalation-spec, commit abc1234 or v1.2.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-were-doing
+    attributes:
+      label: What you were doing
+      description: What you were trying to do when you ran into the problem. Include the exact command, request, or steps you took.
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What actually happened. Paste the exact error text or output if there is any.
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-you-expected
+    attributes:
+      label: What you expected
+      description: What you expected to happen instead, and why.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: This is not a security report.
+          required: true
+        - label: Any example data included here is fabricated, not from a real customer or site.
+          required: true
